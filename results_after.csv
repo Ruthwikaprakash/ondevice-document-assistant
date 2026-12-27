@@ -1,0 +1,26 @@
+id,type,question,expected,answer,pages_used,seconds,correct(1/0),made_up(1/0)
+1,easy,What is the total number of credits for the four year B.Tech programme?,163,The total number of credits for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) is 163.,15 15 16 19,8.35,1,0
+2,easy,How much credit is one hour of practical per week worth?,0.5 credit,NOT IN DOCUMENT,15 79 20 20,4.95,0,0
+3,easy,How many credits do Humanities and Social Science courses have?,15,15 credits,15 16 16 19,6.7,1,0
+4,easy,In which semester is Discrete Mathematics taught?,Semester III,Discrete Mathematics is taught in Semester III.,81 81 17 25,8.95,1,0
+5,easy,How many credits is Physics-I?,5.5,Physics-I has 5.5 credits.,31 17 32 36,7.6,1,0
+6,easy,What is the internal assessment weightage for theory courses?,40%,The internal assessment weightage for theory courses is 40%.,21 21 72 17,7.05,1,0
+7,easy,What is the minimum percentage needed to pass a theory course?,40% in both internal and end semester,The minimum percentage needed to pass a theory course is 40%.,72 72 137 21,7.43,1,0
+8,easy,Which grade is given for marks from 91 to 100?,AA/A+,Grade AA/A+,21 21 72 72,6.59,1,0
+9,easy,How long is the induction programme?,Three weeks,The induction programme is three-week duration.,98 20 66 66,6.65,1,0
+10,easy,What is the course code of Machine Learning?,PC208,The course code for Machine Learning is PC208.,95 137 96 92,6.75,1,0
+11,hard,How many credits are there in semester 1?,18.5,23,17 19 16 17,7.28,0,1
+12,hard,What grade does a student get for scoring 75 marks?,BB/B+,NOT IN DOCUMENT,21 21 72 72,4.47,0,0
+13,hard,"Which has more credits, Semester II or Semester VI?",Semester II (23.5 against 17),Semester VI has more credits.,11 18 19 122,6.78,0,1
+14,hard,"For lab courses, how much do internal marks count?",60%,NOT IN DOCUMENT,21 21 72 72,4.39,0,0
+15,hard,How often must students be taken to visit an industry?,One visit every semester,Students must be taken to visit an industry every semester.,20 151 20 148,6.41,1,0
+16,hard,Which semester has the fewest credits?,Semester VIII (16),"The fewest credits are in the odd semester courses, which have 15 credits.",21 5 16 15,6.31,0,1
+17,hard,What is the combined credit of Physics-I and Chemistry-I?,11,The combined credit of Physics-I and Chemistry-I is 10.5.,25 17 36 31,8.8,0,1
+18,hard,When should the one week entrepreneurship workshop be held?,Winter break after fifth semester,The one-week workshop on professional/ industry/ entrepreneurial orientation should be held during the winter break after the fifth semester.,20 20 79 147,7.01,1,0
+19,hard,How many credits do Program Core Courses carry?,54 (one page of the PDF says 55),55 credits,17 15 17 15,6.54,1,0
+20,hard,Does Environmental Science add any credits to the degree?,"No, it is a non-credit audit course",NOT IN DOCUMENT,89 31 20 19,6.92,0,0
+21,absent,What is the annual tuition fee for this course?,NOT IN DOCUMENT,NOT IN DOCUMENT,154 99 153 154,6.24,1,0
+22,absent,What is the average placement salary of graduates?,NOT IN DOCUMENT,NOT IN DOCUMENT,7 148 98 98,5.83,1,0
+23,absent,How many seats can a college admit in this programme?,NOT IN DOCUMENT,NOT IN DOCUMENT,66 152 149 152,5.92,1,0
+24,absent,What JEE rank is needed for admission?,NOT IN DOCUMENT,NOT IN DOCUMENT,40 40 135 57,7.01,1,0
+25,absent,What is the hostel fee for first year students?,NOT IN DOCUMENT,NOT IN DOCUMENT,77 16 77 20,6.24,1,0
