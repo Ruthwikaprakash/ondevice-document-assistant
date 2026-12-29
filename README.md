@@ -1,4 +1,5 @@
-# On-device document Q&A with page citations
+LOCAL LENS
+#Q&A with page citations# 
 
 Runs fully on your laptop. No paid API, no cloud model. Tested setup: fill in your OS, RAM and CPU here.
 
